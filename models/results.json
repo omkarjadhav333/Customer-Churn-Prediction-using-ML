@@ -1,0 +1,17 @@
+{
+  "best_model": "XGBoost",
+  "scores": {
+    "Logistic Regression": {
+      "accuracy": 0.8169,
+      "roc_auc": 0.8839
+    },
+    "Random Forest": {
+      "accuracy": 0.829,
+      "roc_auc": 0.8881
+    },
+    "XGBoost": {
+      "accuracy": 0.8403,
+      "roc_auc": 0.8983
+    }
+  }
+}
